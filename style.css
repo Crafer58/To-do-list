@@ -1,0 +1,175 @@
+/* Include the padding and border in an element's total width and height */
+* {
+  box-sizing: border-box;
+}
+
+/* Remove margins and padding from the list */
+ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+/* Style the list items */
+li {
+  cursor: pointer;
+  position: relative;
+  padding: 12px 8px 12px 40px;
+  background: #D9E4EC;
+  font-size: 18px;
+  transition: 0.2s;
+
+  /* make the list items unselectable */
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  border: black;
+  border-width: 0.5px;
+  border-style: solid;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 20px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* Set all odd list items to a different color (zebra-stripes) */
+li:nth-child(odd) {
+  background: #B7CFDC;
+}
+
+/* Darker background-color on hover */
+li:hover {
+  background: #6AABD2;
+}
+
+/* When clicked on, add a background color and strike out text */
+li.checked {
+  background: #385E72;
+  color: black;
+  text-decoration: line-through;
+  text-decoration-color: white;
+}
+
+/* Add a "checked" mark when clicked on */
+li.checked::before {
+  content: '\2713';
+  position: absolute;
+  color: white;
+  top: 10px;
+  left: 16px;
+  font-size: 20px;
+}
+
+/* Style the close button */
+.close {
+  position: absolute;
+  right: 0;
+  top: 0;
+  padding: 12px 16px 12px 16px;
+}
+
+.close:hover {
+  background-color: #f44336;
+  color: white;
+}
+
+/* Style the header */
+.header {
+  background-color: #6AABD2;
+  padding: 5px 40px;
+  padding-top: 5;
+  padding-bottom: 5;
+  color: black;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 5px;
+}
+
+/* Style the input */
+input {
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  width: 60%;
+  padding: 10px;
+  float: left;
+  font-size: 16px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  background-color: #e4e6f7;
+  border-style: solid;
+  border-color: black;
+  border-radius: 10px;
+}
+
+/* Style the "Add" button */
+.addBtn {
+  padding: 8px;
+  width: 15%;
+  background: #B7CFDC;
+  color: #555;
+  float: left;
+  text-align: center;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 10px;
+  border-color: black;
+  border-style: solid;
+  margin: 0;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 20px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.addBtn:hover {
+  background-color: #98AFC7;
+  color: white;
+}
+
+/* style the heading */
+#h1 {
+  font-size: 60px;
+  font-weight: bold;
+  font-family: cursive;
+  text-align: center;
+}
+
+/* style the remove button */
+.removeBtn {
+  margin-left: 10px;
+  padding: 8px;
+  width: 20%;
+  background: #B7CFDC;
+  color: #555;
+  float: left;
+  text-align: center;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 10px;
+  margin: 0;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 20px;
+  border-color: black;
+  border-style: solid;
+}
+
+.removeBtn:hover {
+  background-color: #98AFC7;
+  color: white;
+}
+
+/* style the total task counter */
+.tc {
+  font-size: 25px;
+  text-align: center;
+  margin-bottom: 10px;
+  margin-top: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h4 {
+  display: inline-block;
+}

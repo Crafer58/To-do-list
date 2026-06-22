@@ -1,0 +1,23 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>To-Do List: Group 6</title>
+</head>
+
+<body style="background-color: #385E72;">
+    <div id="myDIV" class="header">
+        <h1 id="h1">My To Do List</h1>
+        <input type="text" id="myInput" placeholder="Enter Task">
+        <span onclick="newElement()" class="addBtn">Add Task</span>
+        <span onclick="deleteAll()" class="removeBtn"> Delete Completed Tasks</span>
+        <br><br>
+        <h4 class="tc" id="total">Total Task Count: <label class="tc" id="total_task">0</label> | Completed Tasks:
+            <label class="tc" id="completed_task">0</label>
+        </h4>
+    </div>
+    <ul id="myUL"></ul>
+    <script src="main.js"></script>
+</body>
+
+</html>
